@@ -1,4 +1,4 @@
-## SIMPLE ERROR DETECTION
+## SIMPLE ERROR DETECTION (SCALAR)
 (=> (DEC (e (P {~P})))) (INC (Er {~P})))
  
 (=> (!= (P {~P}) {~P})) (mn (e (P {~P})))) )
